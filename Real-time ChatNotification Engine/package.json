@@ -1,0 +1,32 @@
+{
+  "name": "realtime-chat-notification-engine",
+  "version": "1.0.0",
+  "description": "Real-time Chat/Notification Engine using WebSockets and Redis for scalable messaging",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "nodemon server/index.js",
+    "client": "cd client && npm start",
+    "install-all": "npm install && cd client && npm install"
+  },
+  "keywords": [
+    "websocket",
+    "realtime",
+    "chat",
+    "notification",
+    "redis",
+    "socket.io"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.6.1",
+    "redis": "^4.6.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
